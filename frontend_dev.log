@@ -1,0 +1,10 @@
+
+> frontend@0.0.0 dev
+> vite --port 3000 --host
+
+
+  VITE v8.0.0  ready in 509 ms
+
+  ➜  Local:   http://localhost:3000/
+  ➜  Network: http://10.154.236.48:3000/
+  ➜  press h + enter to show help
